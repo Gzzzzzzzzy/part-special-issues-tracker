@@ -223,9 +223,9 @@
       "part": "B",
       "title": "可信交通人工智能的数学基础",
       "english": "Mathematical Foundations for Trustworthy AI Applications in Transportation Systems",
-      "deadline": "2026-12-01",
+      "deadline": "2027-03-31",
       "url": "https://www.sciencedirect.com/special-issue/331394/mathematical-foundations-for-trustworthy-ai-applications-in-transportation-systems",
-      "note": "",
+      "note": "当前参考日期取自期刊官方征稿页；原 2026-12-01 日期保留在历史记录中。",
       "verification": "转载源自动采集，尚未完成出版社详情页核验",
       "deadline_observations": [
         {
@@ -237,40 +237,66 @@
           "date": "2027-03-31",
           "source": "https://journalcompass.com/en/journals/transportation-research-part-b-methodological-01912615.html",
           "observed_at": "2026-11-27T08:31:30.179310+00:00"
+        },
+        {
+          "date": "2027-03-31",
+          "source": "https://www.sciencedirect.com/special-issue/331394/mathematical-foundations-for-trustworthy-ai-applications-in-transportation-systems",
+          "observed_at": "2026-12-24"
         }
       ],
       "reported_deadline": "2027-03-31",
-      "deadline_conflict": true,
+      "deadline_conflict": false,
       "source_url": "https://journalcompass.com/en/journals/transportation-research-part-b-methodological-01912615.html",
       "source_checked_at": "2026-12-24T02:37:42.854115+00:00",
       "source_status": "listed",
       "last_seen_at": "2026-12-24T02:37:42.854115+00:00",
       "details": {
-        "checked_at": "2026-11-17",
+        "checked_at": "2026-12-24",
         "update_policy": "manual_curated",
-        "verification": "组织者或客座编辑公开页面核对；不是出版社详情页核验",
-        "scope_summary": "强调交通人工智能的数学基础，而非只把 AI 用作预测工具；关注可行性、最优性、均衡或性能保证，以及交通知识与模型结构的融合、可解释的系统行为洞见。",
+        "verification": "已核对 ScienceDirect 官方特刊征稿详情；纯应用实证若没有方法或理论见解，官网明确列为不在范围内。",
+        "scope_summary": "面向可信交通 AI 的数学和方法基础。欢迎将交通流、排队、网络约束、出行行为或离散选择结构嵌入 AI 模型，也欢迎具有理论性质的学习与优化算法、多智能体均衡与稳定性、泛化和可识别性分析，以及交通 AI 的可解释性和形式验证。选题示例：给出交通决策算法的收敛条件，或分析预测模型在交通网络约束下的稳健性。单纯应用现成 AI、仅对比预测指标而无方法或理论见解，不在征稿范围内。",
         "guest_editors": [
           {
-            "name": "Lili Du"
+            "name": "Lili Du",
+            "affiliation": "佛罗里达大学"
           },
           {
-            "name": "Zhiwei Chen"
+            "name": "Zhiwei Chen",
+            "affiliation": "德雷塞尔大学"
           },
           {
-            "name": "Neda Masoud"
+            "name": "Neda Masoud",
+            "affiliation": "密歇根大学"
           }
         ],
         "guest_editors_complete": true,
         "important_dates": [
           {
-            "label": "投稿截止（客座编辑实验室页面）",
+            "label": "官方列出的截稿日",
+            "date": "2027-03-31",
+            "source_url": "https://www.sciencedirect.com/special-issue/331394/mathematical-foundations-for-trustworthy-ai-applications-in-transportation-systems",
+            "checked_at": "2026-12-24"
+          },
+          {
+            "label": "早期公告日期（历史记录）",
             "date": "2026-12-01",
             "source_url": "https://public.websites.umich.edu/nmasoud/index.html",
             "checked_at": "2026-11-17"
           }
         ],
         "sources": [
+          {
+            "url": "https://www.sciencedirect.com/special-issue/331394/mathematical-foundations-for-trustworthy-ai-applications-in-transportation-systems",
+            "title": "ScienceDirect 特刊征稿详情",
+            "type": "publisher_detail",
+            "checked_at": "2026-12-24",
+            "supports": [
+              "scope_summary",
+              "guest_editors",
+              "important_dates",
+              "article_type"
+            ]
+          },
           {
             "url": "https://www.linkedin.com/posts/neda-masoud-99418825_transportation-research-part-b-methodological-activity-7477779052313980928-knXS",
             "title": "Neda Masoud 的特刊征稿说明",
@@ -290,7 +316,8 @@
               "important_dates"
             ]
           }
-        ]
+        ],
+        "article_type": "Math AI for Transport Sys"
       }
     },
     {
@@ -1007,7 +1034,7 @@
     },
     {
       "part": "C",
-      "title": "From Isolated Agents to Collective Dynamics: Embodied Mobility in Next-Generation Transportation Systems",
+      "title": "具身交通智能：从单体行动到系统协同",
       "english": "From Isolated Agents to Collective Dynamics: Embodied Mobility in Next-Generation Transportation Systems",
       "deadline": "2027-08-31",
       "url": "https://www.sciencedirect.com/special-issue/339251/from-isolated-agents-to-collective-dynamics-embodied-mobility-in-next-generation-transportation-systems",
@@ -1025,11 +1052,59 @@
       "source_checked_at": "2026-12-24T02:37:42.854115+00:00",
       "verification": "转载源自动采集，尚未完成出版社详情页核验",
       "source_status": "listed",
-      "last_seen_at": "2026-12-24T02:37:42.854115+00:00"
+      "last_seen_at": "2026-12-24T02:37:42.854115+00:00",
+      "details": {
+        "checked_at": "2026-12-24",
+        "update_policy": "manual_curated",
+        "verification": "已核对 ScienceDirect 官方特刊征稿详情；选题示例为本页导读，不是额外投稿要求。",
+        "scope_summary": "研究具身智能体（如自动驾驶车辆、配送机器人）如何在真实交通环境中与人和其他智能体交互，以及这些交互对交通网络的整体影响。征稿覆盖多智能体协同控制与资源分配、混合交通行为与安全、拥堵外溢和网络均衡、物理约束下的决策模型，以及跨场景仿真验证。选题示例：比较不同自动驾驶车队协调策略对混合车流、道路容量和安全的影响。",
+        "guest_editors": [
+          {
+            "name": "Wei Ma",
+            "affiliation": "香港理工大学"
+          },
+          {
+            "name": "Mostafa Ameli",
+            "affiliation": "法国古斯塔夫·埃菲尔大学"
+          },
+          {
+            "name": "Maria Laura Delle Monache",
+            "affiliation": "加州大学伯克利分校"
+          },
+          {
+            "name": "Pan Shang",
+            "affiliation": "北京交通大学"
+          }
+        ],
+        "guest_editors_complete": true,
+        "article_type": "VSI:Embodied Mobility Systems",
+        "important_dates": [
+          {
+            "label": "官方列出的截稿日",
+            "date": "2027-08-31",
+            "source_url": "https://www.sciencedirect.com/special-issue/339251/from-isolated-agents-to-collective-dynamics-embodied-mobility-in-next-generation-transportation-systems",
+            "checked_at": "2026-12-24"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.sciencedirect.com/special-issue/339251/from-isolated-agents-to-collective-dynamics-embodied-mobility-in-next-generation-transportation-systems",
+            "title": "ScienceDirect 特刊征稿详情",
+            "type": "publisher_detail",
+            "checked_at": "2026-12-24",
+            "supports": [
+              "scope_summary",
+              "guest_editors",
+              "important_dates",
+              "article_type"
+            ]
+          }
+        ]
+      }
     },
     {
       "part": "C",
-      "title": "Next-Generation Railway Optimization: Bridging AI and OR Techniques",
+      "title": "新一代铁路优化：融合 AI 与运筹学",
       "english": "Next-Generation Railway Optimization: Bridging AI and OR Techniques",
       "deadline": "2027-12-31",
       "url": "https://www.sciencedirect.com/special-issue/339950/next-generation-railway-optimization-bridging-ai-and-or-techniques",
@@ -1047,11 +1122,59 @@
       "source_checked_at": "2026-12-24T02:37:42.854115+00:00",
       "verification": "转载源自动采集，尚未完成出版社详情页核验",
       "source_status": "listed",
-      "last_seen_at": "2026-12-24T02:37:42.854115+00:00"
+      "last_seen_at": "2026-12-24T02:37:42.854115+00:00",
+      "details": {
+        "checked_at": "2026-12-24",
+        "update_policy": "manual_curated",
+        "verification": "已核对 ScienceDirect 官方特刊征稿详情；选题示例为本页导读，不是额外投稿要求。",
+        "scope_summary": "面向铁路规划、运营和管理，征集有明确方法贡献的 AI、运筹学或二者融合研究。方向包括线路与运能规划、列车时刻表与扰动后的重排、客流不确定性、车辆与乘务调度、预测性维修、节能运营及轨道与其他公共交通衔接。选题示例：把客流或故障预测接入列车重排，并评估是否减少延误，而不只报告预测误差。",
+        "guest_editors": [
+          {
+            "name": "Valentina Cacchiani",
+            "affiliation": "博洛尼亚大学"
+          },
+          {
+            "name": "Marie Schmidt",
+            "affiliation": "维尔茨堡大学"
+          },
+          {
+            "name": "Yihui Wang",
+            "affiliation": "德累斯顿工业大学"
+          },
+          {
+            "name": "Lixing Yang",
+            "affiliation": "北京交通大学"
+          }
+        ],
+        "guest_editors_complete": true,
+        "article_type": "VSI:Railway AI-OR Optimization",
+        "important_dates": [
+          {
+            "label": "官方列出的截稿日",
+            "date": "2027-12-31",
+            "source_url": "https://www.sciencedirect.com/special-issue/339950/next-generation-railway-optimization-bridging-ai-and-or-techniques",
+            "checked_at": "2026-12-24"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.sciencedirect.com/special-issue/339950/next-generation-railway-optimization-bridging-ai-and-or-techniques",
+            "title": "ScienceDirect 特刊征稿详情",
+            "type": "publisher_detail",
+            "checked_at": "2026-12-24",
+            "supports": [
+              "scope_summary",
+              "guest_editors",
+              "important_dates",
+              "article_type"
+            ]
+          }
+        ]
+      }
     },
     {
       "part": "E",
-      "title": "Advancing Uncertainty-Aware Modelling and Decision-Making for Multimodal Transportation and Logistics Systems",
+      "title": "多式联运与物流系统的不确定性建模和决策",
       "english": "Advancing Uncertainty-Aware Modelling and Decision-Making for Multimodal Transportation and Logistics Systems",
       "deadline": "2027-07-04",
       "url": "https://www.sciencedirect.com/special-issue/339814/advancing-uncertainty-aware-modelling-and-decision-making-for-multimodal-transportation-and-logistics-systems",
@@ -1069,11 +1192,59 @@
       "source_checked_at": "2026-12-24T02:37:42.854115+00:00",
       "verification": "转载源自动采集，尚未完成出版社详情页核验",
       "source_status": "listed",
-      "last_seen_at": "2026-12-24T02:37:42.854115+00:00"
+      "last_seen_at": "2026-12-24T02:37:42.854115+00:00",
+      "details": {
+        "checked_at": "2026-12-24",
+        "update_policy": "manual_curated",
+        "verification": "已核对 ScienceDirect 官方特刊征稿详情；选题示例为本页导读，不是额外投稿要求。",
+        "scope_summary": "关注新服务缺少历史数据、人机交互与采纳行为难预测，以及供应链中断、气候等外部冲击带来的不确定性。方向包括运输与物流预测和异常检测、不确定条件下的运营决策、自动化系统的安全控制、不完全信息下的行为建模，以及风险评估和中断恢复。选题示例：比较不同中断情景下的联运改道或运力配置。除相关会议推荐论文，官网也明确欢迎其他符合范围的来稿。",
+        "guest_editors": [
+          {
+            "name": "Qiang Meng",
+            "affiliation": "香港科技大学（广州）"
+          },
+          {
+            "name": "Kaidi Yang",
+            "affiliation": "新加坡国立大学"
+          },
+          {
+            "name": "Yang Liu",
+            "affiliation": "新加坡国立大学"
+          },
+          {
+            "name": "Raymond Ghim Ping Ong",
+            "affiliation": "新加坡国立大学"
+          }
+        ],
+        "guest_editors_complete": true,
+        "article_type": "VSI: Uncertainty_Hans",
+        "important_dates": [
+          {
+            "label": "官方列出的截稿日",
+            "date": "2027-07-04",
+            "source_url": "https://www.sciencedirect.com/special-issue/339814/advancing-uncertainty-aware-modelling-and-decision-making-for-multimodal-transportation-and-logistics-systems",
+            "checked_at": "2026-12-24"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.sciencedirect.com/special-issue/339814/advancing-uncertainty-aware-modelling-and-decision-making-for-multimodal-transportation-and-logistics-systems",
+            "title": "ScienceDirect 特刊征稿详情",
+            "type": "publisher_detail",
+            "checked_at": "2026-12-24",
+            "supports": [
+              "scope_summary",
+              "guest_editors",
+              "important_dates",
+              "article_type"
+            ]
+          }
+        ]
+      }
     },
     {
       "part": "E",
-      "title": "Advancements in Sustainable and Resilient Maritime and Air Transport",
+      "title": "海运与航空运输的可持续发展及韧性",
       "english": "Advancements in Sustainable and Resilient Maritime and Air Transport",
       "deadline": "2027-08-30",
       "url": "https://www.sciencedirect.com/special-issue/339853/advancements-in-sustainable-and-resilient-maritime-and-air-transport",
@@ -1091,7 +1262,53 @@
       "source_checked_at": "2026-12-24T02:37:42.854115+00:00",
       "verification": "转载源自动采集，尚未完成出版社详情页核验",
       "source_status": "listed",
-      "last_seen_at": "2026-12-24T02:37:42.854115+00:00"
+      "last_seen_at": "2026-12-24T02:37:42.854115+00:00",
+      "details": {
+        "checked_at": "2026-12-24",
+        "update_policy": "manual_curated",
+        "verification": "期刊官网的征稿索引已核实总体范围、客座编辑和截止日期；未核实特刊详情及投稿类型。",
+        "scope_summary": "征集围绕海运或航空可持续性与韧性的理论、方法、技术、运营和政策研究。选题示例（供判断匹配度，非官网细则）：比较航运减排政策的成本与环境收益，或评估极端天气下航线调整、机场和港口的运营恢复。期刊主页已核实上述总体范围、编辑及截稿日期；征稿详情暂未核实，投稿系统中的特刊类型请以官方通知为准。",
+        "guest_editors": [
+          {
+            "name": "Yusheng Zhou",
+            "affiliation": "香港理工大学"
+          },
+          {
+            "name": "Gabriel Fuentes",
+            "affiliation": "挪威经济学院"
+          },
+          {
+            "name": "Thalis P.V. Zis",
+            "affiliation": "塞浦路斯理工大学"
+          },
+          {
+            "name": "Tsz Leung Yip",
+            "affiliation": "香港理工大学"
+          }
+        ],
+        "guest_editors_complete": true,
+        "important_dates": [
+          {
+            "label": "官方列出的截稿日",
+            "date": "2027-08-30",
+            "source_url": "https://www.sciencedirect.com/science/journal/1366-5545",
+            "checked_at": "2026-12-24"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.sciencedirect.com/science/journal/1366-5545",
+            "title": "Part E 期刊官方征稿索引",
+            "type": "publisher_index",
+            "checked_at": "2026-12-24",
+            "supports": [
+              "scope_summary",
+              "guest_editors",
+              "important_dates"
+            ]
+          }
+        ]
+      }
     },
     {
       "part": "F",
